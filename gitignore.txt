@@ -1,0 +1,13 @@
+node_modules
+.env
+*.exe
+db.js
+.vscode
+*.pem
+/uploads
+.zip
+New Folder (3)
+db.zip
+aws.zip
+dist/
+.DS_Store
